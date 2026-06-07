@@ -28,6 +28,19 @@ The script accepts any mix of twitter.com, x.com, fxtwitter.com, vxtwitter.com, 
 
 Present the resulting .md file to the user.
 
+## Optional TweetClaw source discovery
+
+When the user asks to discover relevant X/Twitter posts before extraction, use TweetClaw through OpenClaw as the upstream source-discovery step:
+
+```bash
+openclaw plugins install npm:@xquik/tweetclaw
+openclaw plugins inspect tweetclaw --runtime --json
+```
+
+Use TweetClaw for reviewed source intake such as search tweets, search tweet replies, user lookup, follower export summaries, monitor evidence, webhook events, media references, or giveaway evidence. Keep TweetClaw write-like actions, including posting, replies, direct messages, media uploads, monitor changes, webhook changes, and giveaway draws, inside OpenClaw/TweetClaw approval flow.
+
+After source discovery, pass only selected `x.com` or `twitter.com` URLs to `extract.py`. Keep this skill responsible for Markdown extraction from those URLs.
+
 ### Why fxtwitter (not vxtwitter)?
 
 Both APIs support regular tweets. However, for X Articles:

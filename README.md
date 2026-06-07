@@ -11,6 +11,12 @@ Extract Twitter/X posts and Articles into clean markdown. Works as an agent skil
 - No API key required (uses the public [fxtwitter](https://github.com/FixTweet/FxTwitter) API)
 - Multiple URLs in a single run, combined into one `.md` file
 
+## Optional Source Discovery
+
+If you need to find relevant X/Twitter posts before extraction, use [TweetClaw](https://github.com/Xquik-dev/tweetclaw) first as an OpenClaw source-discovery plugin.
+
+TweetClaw can help agents collect reviewed source URLs, tweet IDs, handles, search results, reply threads, follower context, monitor evidence, webhook events, media references, or giveaway evidence. Then pass the selected `x.com` or `twitter.com` URLs to this skill for Markdown extraction.
+
 ## Install
 
 ```bash
